@@ -1,11 +1,18 @@
-# Sample Snack app
+# Gratitude App
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+A mobile app built with **React Native** and **Expo** that helps users log and share their daily gratitudes. Users can create public or private posts, view feeds, and interact with profiles. The app also integrates with **Firebase** for authentication and data storage.
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+## Features
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
+- **User Authentication:** Sign up, log in, and persist user sessions using Firebase Auth.
+- **Post Feed:** View public posts from all users in a global feed.
+- **Profile Management:** View your profile, follower/following counts, and private posts.
+- **Add Gratitudes:** Create public or private posts to share your gratitude.
+- **Responsive UI:** Tabs for easy navigation between Feed, Create Post, and Profile screens.
+- **Image Uploads:** Users can upload profile pictures and images in posts.
+- **Loading Indicators:** Spinner displays while fetching data from Firebase.
 
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
-
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+Setup:
+- Install dependencies: `npm install`
+- Add your Firebase config to `firebaseConfig.local.js` (ignored by git)
+- Start: `npm run start`
